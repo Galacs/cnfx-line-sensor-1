@@ -1,5 +1,7 @@
 # CNFX Line Sensor 1
 
+*2026-11-24 - 2026-11-27*
+
 Line sensor for the cnfx series with ten reflective sensors, 40mA LED illumination, CAN interface and 5V 1A input efuse.
 
 Documentation: [Valrobotik Docs](https://docs.valrobotik.fr/sdl/architecture/cnfx-line-sensor-1)
@@ -12,6 +14,10 @@ Documentation: [Valrobotik Docs](https://docs.valrobotik.fr/sdl/architecture/cnf
 - TPS259472A (5A input eFuse)
 - 10x QRE1113GR (reflectance sensor)
 - AP3031 (LED driver)
+
+## Related repositories
+
+- [Valrobotik/cnfx-line-sensor-lib](https://github.com/Valrobotik/cnfx-line-sensor-lib) (CNFX line sensor firmware/library)
 
 ## Top preview
 
